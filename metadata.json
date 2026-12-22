@@ -1,0 +1,6 @@
+{
+  "name": "lock",
+  "description": "Minimalist app lock with multi-segment daily time windows, duration limits, 08:00–09:00 unlock window, and usage charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

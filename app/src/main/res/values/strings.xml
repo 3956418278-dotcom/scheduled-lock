@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">lock</string>
+    <string name="nav_overview">今日</string>
+    <string name="nav_rules">应用</string>
+    <string name="nav_insights">统计</string>
+    <string name="settings_title">设置</string>
+    <string name="permission_grant">授权</string>
+    <string name="monitor_channel_name">lock 守护</string>
+    <string name="monitor_channel_desc">应用时间窗与时长监测</string>
+    <string name="alert_channel_name">锁定提醒</string>
+    <string name="alert_channel_desc">超限或非开放时段提醒</string>
+    <string name="cd_settings">设置</string>
+    <string name="cd_app_icon">应用图标</string>
+    <string name="cd_usage_ring">时长环图</string>
+    <string name="cd_usage_illustration">统计权限示意图</string>
+    <string name="cd_batch">批量设置</string>
+    <string name="cd_add_window">添加时段</string>
+    <string name="cd_remove_window">移除时段</string>
+    <string name="cd_preview_shield">预览锁定页</string>
+</resources>
